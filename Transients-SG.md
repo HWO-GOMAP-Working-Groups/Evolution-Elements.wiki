@@ -1,4 +1,4 @@
-The Transients SG is under the Evolution of Elements WG. 
+The Transients SG is under the Evolution of the Elements WG. 
 [add brief description of SG here]
 
 
