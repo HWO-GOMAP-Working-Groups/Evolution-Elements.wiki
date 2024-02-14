@@ -7,6 +7,6 @@
 
 # Meetings
 * [WG Meetings: Evolution of the Elements]()
-* [SG Meetings: Stars & Stellar Populations]()
-* [SG Meetings: Star Formation]()
+* [SG Meetings: Stars & Stellar Populations](https://github.com/HWO-GOMAP-Working-Groups/Evolution-Elements/wiki/SG-Meetings:-Stars-&-Stellar-Populations)
+* [SG Meetings: Star Formation](https://github.com/HWO-GOMAP-Working-Groups/Evolution-Elements/wiki/SG-Meetings:-Star-Formation)
 * [SG Meetings: Transients]()
