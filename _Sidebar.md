@@ -3,7 +3,7 @@
 ### Sub-Groups
 * [Stars & Stellar Populations](https://github.com/HWO-GOMAP-Working-Groups/Evolution-Elements/wiki/Stars-&-Stellar-Populations-SG)
 * [Star Formation](https://github.com/HWO-GOMAP-Working-Groups/Evolution-Elements/wiki/Star-Formation-SG)
-* [Cosmic Explosions](https://github.com/HWO-GOMAP-Working-Groups/Evolution-Elements/wiki/Transients-SG)
+* [Cosmic Explosions](https://github.com/HWO-GOMAP-Working-Groups/Evolution-Elements/wiki/Cosmic-Explosions-SG)
 
 ## Meetings
 * [WG Meetings: Evolution of the Elements](https://github.com/HWO-GOMAP-Working-Groups/Evolution-Elements/wiki/WG-Meetings:-Evolution-of-the-Elements)
