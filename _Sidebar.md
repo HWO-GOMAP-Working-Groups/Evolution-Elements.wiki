@@ -9,4 +9,4 @@
 * [WG Meetings: Evolution of the Elements](https://github.com/HWO-GOMAP-Working-Groups/Evolution-Elements/wiki/WG-Meetings:-Evolution-of-the-Elements)
 * [SG Meetings: Stars & Stellar Populations](https://github.com/HWO-GOMAP-Working-Groups/Evolution-Elements/wiki/SG-Meetings:-Stars-&-Stellar-Populations)
 * [SG Meetings: Star Formation](https://github.com/HWO-GOMAP-Working-Groups/Evolution-Elements/wiki/SG-Meetings:-Star-Formation)
-* [SG Meetings: Transients](https://github.com/HWO-GOMAP-Working-Groups/Evolution-Elements/wiki/SG-Meetings:-Transients)
+* [SG Meetings: Cosmic Explosions](https://github.com/HWO-GOMAP-Working-Groups/Evolution-Elements/wiki/SG-Meetings:-Transients)
