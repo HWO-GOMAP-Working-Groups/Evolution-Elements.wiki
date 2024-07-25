@@ -1,17 +1,21 @@
 The Star Formation SG is under the Evolution of the Elements WG. 
 [add brief description of SG here]
 
-
 ## Team
 
 Co-Chairs:
-* TBD
-* TBD
+* Roberta Paladini (Caltech-IPAC)
+* Samir Salim (Indiana University)
 
 GIG POC: Megan Ansdell, NASA HQ
 
 Steering Committee:
-* TBD
+* Mederic Boquien (Universite' Cote d'Azur)
+* Yumi Choi (NOIRLab)
+* Matthew Hayes (Stockholm University)
+* Brandon Hensley (JPL)
+* Vianney Lebouteiller (Universite' Paris-Saclay)
+* Julia Roman-Duval (STScI)
 
 
 ## Meetings
